@@ -1,0 +1,11 @@
+{
+    "BOT_TOKEN": "YOUR_DISCORD_BOT_TOKEN_HERE",
+    "PREFIX": "$",
+    "MAIN_GUILD_ID": 1234,
+    "EXECUTIVE_ROLE_ID": 1234,
+    "GLOBAL_FOOTER_TEXT": "YOUR_FOOTER_TEXT_HERE",
+    "EMBED_COLOR": 16777215,
+
+    "ETHERSCAN_API_KEY": "YOUR_ETHERSCAN_API_KEY_HERE",
+    "SOLANA_RPC": "https://api.mainnet-beta.solana.com"
+}
